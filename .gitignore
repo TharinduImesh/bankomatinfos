@@ -19,3 +19,5 @@ proguard/
 *.ipr
 *.iws
 .idea/
+config.bat
+node_modules
